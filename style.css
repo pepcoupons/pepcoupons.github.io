@@ -407,3 +407,96 @@ footer .logo .brand-mark{width:38px;height:38px;flex-basis:38px}
   object-fit:contain!important;
   object-position:left center;
 }
+
+
+/* Premium homepage coupon card inspired by the supplied reference.
+   Product photography and product-name area intentionally omitted. */
+.hero .stack{max-width:590px;width:100%;padding:0 8px 8px}
+.hero .stack:before{background:#b9d8f5;transform:rotate(-3deg) translate(-10px,8px)}
+.hero .stack:after{background:#d9edfa;transform:rotate(2deg) translate(10px,8px)}
+.hero .fc{
+  min-height:0!important;
+  overflow:hidden;
+  color:#fff;
+  background:linear-gradient(145deg,#214b91 0%,#102754 72%,#0d2045 100%);
+  border:1px solid #4567a0;
+  border-radius:30px;
+  box-shadow:0 24px 56px #10275435;
+}
+.hero .fc .top.coupon-hero-top{
+  min-height:0!important;
+  display:flex!important;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:24px;
+  padding:28px 30px 24px!important;
+  text-align:left;
+  background:transparent;
+}
+.coupon-store{display:flex;align-items:center;gap:12px;min-width:0}
+.coupon-store-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:50%;
+  display:grid;place-items:center;background:#fff;color:#17376c;
+  border:2px solid #ff9c38;font:800 13px var(--d);
+}
+.hero .coupon-store .nm{
+  position:static!important;color:#fff;font:800 19px/1.2 var(--d);
+  overflow-wrap:anywhere;
+}
+.hero .coupon-hero-top .bdg{
+  position:static!important;margin:0!important;
+  display:inline-flex;background:#d7f7e4;color:#145a3b;
+  font:800 12px var(--d);letter-spacing:.06em;
+  padding:7px 12px;border-radius:99px;
+}
+.hero .fc .bot.coupon-hero-bot{
+  padding:26px 30px 30px!important;
+  border-top:1px solid #ffffff30;
+  background:linear-gradient(180deg,#ffffff08,transparent);
+}
+.hero .coupon-hero-bot .pc{
+  color:#fff!important;font-size:clamp(58px,6vw,78px)!important;
+  line-height:1!important;letter-spacing:-.055em;
+}
+.hero .coupon-hero-bot .pc small{
+  color:#fff!important;font-size:clamp(20px,2.3vw,27px)!important;
+  font-weight:700;letter-spacing:0;
+}
+.hero .coupon-hero-bot .ship{
+  color:#c8d8f2;font-size:15px;margin:12px 0 22px;
+}
+.hero .coupon-code-row{padding:5px;border:1px dashed #ffffff55;border-radius:16px;background:#ffffff0d}
+.hero .coupon-code-row .cbtn{
+  min-height:58px;display:flex!important;flex-direction:row!important;
+  justify-content:space-between;gap:12px;padding:12px 14px!important;
+  background:transparent;color:#fff;border-radius:11px;
+}
+.hero .coupon-code-row .cbtn code{
+  font-size:clamp(14px,1.7vw,18px);letter-spacing:.08em;
+  overflow-wrap:anywhere;white-space:normal;text-align:left;
+}
+.hero .coupon-code-row .cbtn span{
+  background:#bff2d2;color:#155c3c;padding:8px 13px;
+}
+.hero .coupon-deal-link{
+  margin-top:16px;padding:15px 18px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:#fff;color:#17376c;font:800 17px var(--d);
+  text-decoration:none;
+}
+.hero .coupon-deal-link:hover{background:#eaf2ff}
+@media(max-width:760px){
+ .hero .stack{max-width:520px;padding:0 5px 6px}
+ .hero .fc .top.coupon-hero-top{padding:22px 20px 18px!important;gap:18px}
+ .hero .fc .bot.coupon-hero-bot{padding:22px 20px 22px!important}
+ .hero .coupon-hero-bot .pc{font-size:60px!important}
+}
+@media(max-width:420px){
+ .hero .fc{border-radius:22px}
+ .hero .fc .top.coupon-hero-top{padding:18px 16px 16px!important}
+ .hero .fc .bot.coupon-hero-bot{padding:18px 16px 18px!important}
+ .hero .coupon-store .nm{font-size:17px}
+ .hero .coupon-hero-bot .pc{font-size:52px!important}
+ .hero .coupon-code-row .cbtn{flex-wrap:wrap;justify-content:center}
+ .hero .coupon-code-row .cbtn code{text-align:center}
+}
