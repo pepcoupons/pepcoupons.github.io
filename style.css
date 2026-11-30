@@ -372,3 +372,38 @@ footer .logo{color:#fff}footer .logo em{color:var(--sun)}footer .nt{fill:var(--n
   .dk .tb { padding:14px !important; }
   .dk .tb .cbtn { justify-content:center; }
 }
+
+
+/* Consistent, properly fitted PepCoupons brand mark */
+.logo .brand-mark{
+  display:block;
+  width:38px;
+  height:38px;
+  flex:0 0 38px;
+  object-fit:contain;
+  object-position:center;
+  border-radius:9px;
+}
+footer .logo .brand-mark{width:38px;height:38px;flex-basis:38px}
+
+/* Display the supplied Disguised Alpha logo without cropping or stretching */
+.dk .sm.da-logo{
+  background:transparent!important;
+  padding:0!important;
+  border-radius:0!important;
+  overflow:visible!important;
+}
+.dk .sm.da-logo img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:100%;
+  object-fit:contain!important;
+  object-position:center;
+}
+.da-detail-logo{
+  max-width:min(100%,250px);
+  height:auto;
+  object-fit:contain!important;
+  object-position:left center;
+}
