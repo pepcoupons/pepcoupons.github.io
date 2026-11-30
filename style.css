@@ -241,3 +241,53 @@ footer .logo{color:#fff}footer .logo em{color:var(--sun)}footer .nt{fill:var(--n
  .dk .tb{padding:14px}
  .dk .tb .cbtn{flex-wrap:wrap;justify-content:center}
 }
+
+/* Final mobile overflow correction for the Featured coupon section */
+.dk{width:100%;max-width:100%;overflow-x:clip}
+.dk>.w{
+ width:calc(100% - 40px)!important;
+ max-width:1120px!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+ padding-left:0!important;
+ padding-right:0!important;
+ box-sizing:border-box!important;
+}
+.dk h2,.dk .sbt{max-width:100%;box-sizing:border-box;overflow-wrap:break-word}
+.dk .sbt{width:100%;max-width:44rem;white-space:normal!important;line-height:1.55}
+.dk .grid{
+ display:grid!important;
+ grid-template-columns:minmax(0, min(100%, 430px))!important;
+ width:100%!important;
+ max-width:100%!important;
+ margin:0!important;
+ padding:0!important;
+ box-sizing:border-box!important;
+}
+.dk .cd{width:100%!important;max-width:430px!important;min-width:0!important;box-sizing:border-box!important}
+.dk .tt,.dk .tb{min-width:0;box-sizing:border-box}
+.dk .ch,.dk .ch>div{min-width:0}
+.dk .dn{font-size:clamp(34px,7vw,54px)!important}
+.dk .dn small{font-size:clamp(15px,3vw,22px)!important}
+.dk .tb .cbtn{width:100%;box-sizing:border-box;min-width:0}
+.dk .tb .cbtn code{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:760px){
+ .dk>.w{width:calc(100% - 36px)!important}
+ .dk .grid{grid-template-columns:minmax(0,1fr)!important}
+ .dk .cd{max-width:430px!important}
+ .dk .sbt{font-size:clamp(16px,3.8vw,20px);margin-bottom:24px}
+}
+@media(max-width:420px){
+ .dk>.w{width:calc(100% - 28px)!important}
+ .dk .tt{grid-template-columns:minmax(0,1fr) auto!important;gap:8px;padding:18px 14px}
+ .dk .ch{gap:8px}
+ .dk .sm.da-logo{width:52px;height:44px;flex-basis:52px}
+ .dk .vn{font-size:15px}
+ .dk .ep{font-size:12px}
+ .dk .dn{font-size:32px!important}
+ .dk .dn small{font-size:14px!important}
+ .dk .tb{padding:14px}
+ .dk .tb .cbtn{gap:8px;padding:13px 10px}
+ .dk .tb .cbtn code{font-size:14px}
+ .dk .tb .cbtn span{font-size:12px;padding:7px 9px}
+}
