@@ -586,3 +586,18 @@ footer .logo .brand-mark{width:38px;height:38px;flex-basis:38px}
 .coupon-vendor-logo{display:block;width:46px;height:46px;flex:0 0 46px;object-fit:contain;object-position:center;padding:4px;background:#fff;border:1px solid #ffffff70;border-radius:50%;box-shadow:0 2px 10px #0002}
 .coupon-store-name{overflow-wrap:anywhere}
 @media(max-width:420px){.coupon-brand{gap:9px}.coupon-vendor-logo{width:40px;height:40px;flex-basis:40px}}
+
+
+/* PepCoupons brand palette for homepage coupon showcase */
+.coupon-showcase{background:linear-gradient(145deg,#0b6259 0%,#0b4f4a 58%,#073d39 100%)!important;color:#fff;border-color:#ffffff35;box-shadow:0 24px 55px #0b4f4a28}
+.coupon-showcase-head{border-bottom-color:#ffffff35}
+.coupon-offer-tag{background:#ffdf91!important;color:#173b36!important}
+.coupon-discount{color:#fff!important}
+.coupon-support{color:#e0f1ed!important}
+.coupon-code-panel{background:#073d39!important;border-color:#ffffff55!important}
+.coupon-code-panel code{color:#fff!important}
+.coupon-code-panel span{background:#c7f0d8!important;color:#155b3c!important}
+.coupon-showcase-cta{background:#ffb627!important;color:#123b36!important}
+.coupon-vendor-logo{width:48px;height:48px;flex:0 0 48px;display:block;object-fit:contain;object-position:center;padding:5px;background:#fff;border:2px solid #ffb627;border-radius:50%;box-shadow:0 2px 12px #061c1a55}
+.coupon-store-name{color:#fff!important}
+@media(max-width:420px){.coupon-vendor-logo{width:42px;height:42px;flex-basis:42px}}
