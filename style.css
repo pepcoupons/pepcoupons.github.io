@@ -203,3 +203,41 @@ footer .logo{color:#fff}footer .logo em{color:var(--sun)}footer .nt{fill:var(--n
  .hero .fc .bot{padding:18px 14px}
  .hero .fc .cbtn{flex-direction:column}
 }
+
+/* Featured coupon card: prevent narrow-column overflow */
+.dk .w{width:100%;max-width:1120px;margin-inline:auto;padding-inline:24px}
+.dk .sbt{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.dk .grid{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:100%}
+.dk .cd{width:100%;max-width:100%;min-width:0;overflow:hidden}
+.dk .tt{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:22px 24px 20px}
+.dk .ch{display:flex;align-items:center;gap:12px;min-width:0}
+.dk .ch>div{min-width:0}
+.dk .vn,.dk .ep{overflow-wrap:anywhere}
+.dk .dn{font-size:clamp(38px,7vw,56px);line-height:1;white-space:nowrap;flex:none}
+.dk .dn small{font-size:clamp(17px,3vw,23px);white-space:nowrap}
+.dk .sm.da-logo{width:72px;height:56px;flex:0 0 72px;border-radius:8px;overflow:hidden;background:#0b4f4a;padding:4px}
+.dk .sm.da-logo img{width:100%;height:100%;object-fit:contain}
+.dk .tb{padding:18px 24px 22px}
+.dk .tb .cbtn{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:10px;min-width:0;padding:15px 16px}
+.dk .tb .cbtn code{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-overflow:clip}
+.dk .tb .cbtn span{flex:none;white-space:nowrap}
+@media(max-width:760px){
+ .dk{padding:48px 0 56px}
+ .dk .w{padding-inline:22px}
+ .dk .tt{grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:20px 18px 18px}
+ .dk .ch{gap:10px}
+ .dk .dn{font-size:clamp(36px,9vw,48px)}
+ .dk .dn small{font-size:17px}
+ .dk .tb{padding:16px 18px 20px}
+}
+@media(max-width:420px){
+ .dk .w{padding-inline:16px}
+ .dk .tt{padding:18px 14px;gap:6px}
+ .dk .sm.da-logo{width:58px;height:48px;flex-basis:58px}
+ .dk .vn{font-size:16px}
+ .dk .ep{font-size:13px}
+ .dk .dn{font-size:36px}
+ .dk .dn small{font-size:15px}
+ .dk .tb{padding:14px}
+ .dk .tb .cbtn{flex-wrap:wrap;justify-content:center}
+}
