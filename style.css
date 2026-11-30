@@ -500,3 +500,44 @@ footer .logo .brand-mark{width:38px;height:38px;flex-basis:38px}
  .hero .coupon-code-row .cbtn{flex-wrap:wrap;justify-content:center}
  .hero .coupon-code-row .cbtn code{text-align:center}
 }
+
+
+/* Screenshot-inspired homepage coupon card: offer-only, no vial/product artwork */
+.hero .stack{max-width:590px;width:100%}
+.hero .fc{min-height:0;background:transparent;border:0;border-radius:0;overflow:visible;box-shadow:none}
+.coupon-showcase{
+  position:relative;z-index:1;overflow:hidden;
+  min-height:490px;padding:30px;
+  color:#fff;border:1px solid #ffffff25;border-radius:34px;
+  background:linear-gradient(145deg,#173a80 0%,#102858 55%,#101e43 100%);
+  box-shadow:0 24px 55px #10285835;
+  transform:rotate(-1deg);
+}
+.coupon-showcase-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:22px;border-bottom:1px solid #ffffff25}
+.coupon-store-name{font:800 20px var(--d);overflow-wrap:anywhere}
+.coupon-offer-tag{font:700 10px var(--d);letter-spacing:.1em;color:#18335d;background:#fff0c7;border-radius:99px;padding:8px 11px;white-space:nowrap}
+.coupon-showcase-main{padding-top:34px}
+.coupon-discount{margin:0;color:#fff;font:800 clamp(58px,7vw,82px)/.98 var(--d);letter-spacing:-.065em}
+.coupon-support{margin:16px 0 26px;color:#d6e2ff;font-size:16px;line-height:1.5}
+.coupon-code-panel{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:17px 18px;border:1px dashed #ffffff55;border-radius:18px;background:#ffffff0d}
+.coupon-code-panel code{min-width:0;color:#fff;font:800 clamp(15px,2vw,20px) var(--m);letter-spacing:.08em;overflow-wrap:anywhere}
+.coupon-code-panel span{flex:none;background:#baf1d0;color:#155b3c;border-radius:99px;padding:7px 11px;font:700 12px var(--d);white-space:nowrap}
+.coupon-showcase-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;min-height:58px;border-radius:16px;background:#fff;color:#17356d;text-decoration:none;font:800 17px var(--d);transition:transform .15s ease}
+.coupon-showcase-cta:hover{transform:translateY(-2px)}
+.hero .dots{margin-top:28px}
+@media(max-width:760px){
+ .coupon-showcase{min-height:0;padding:24px;border-radius:28px;transform:none}
+ .coupon-showcase-main{padding-top:28px}
+ .coupon-discount{font-size:clamp(54px,13vw,76px)}
+ .coupon-code-panel{padding:14px;flex-wrap:wrap}
+}
+@media(max-width:420px){
+ .coupon-showcase{padding:19px}
+ .coupon-showcase-head{align-items:flex-start;flex-direction:column;padding-bottom:17px}
+ .coupon-store-name{font-size:18px}
+ .coupon-showcase-main{padding-top:24px}
+ .coupon-support{font-size:14px}
+ .coupon-code-panel{gap:8px}
+ .coupon-code-panel code{font-size:15px}
+ .coupon-showcase-cta{min-height:52px}
+}
