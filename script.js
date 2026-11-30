@@ -6,8 +6,8 @@ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
 document.addEventListener("click",function(e){var b=e.target.closest("[data-code]");if(b&&!b.disabled)copy(b.dataset.code,b)});
 var q=document.getElementById("q");
 if(q){var c=document.getElementById("fcty"),m=document.getElementById("fmin"),rows=document.querySelectorAll("#tb tr"),none=document.getElementById("none");
-function f(){var t=q.value.trim().toLowerCase(),n=0;rows.forEach(function(r){var ok=(!t||r.dataset.n.indexOf(t)>-1)&&(!c.value||r.dataset.c===c.value)&&(+r.dataset.d>=+m.value);r.hidden=!ok;if(ok)n++});none.hidden=n>0}
-q.oninput=f;c.onchange=f;m.onchange=f;
+function f(){var t=q.value.trim().toLowerCase(),n=0;rows.forEach(function(r){var ok=(!t||r.dataset.n.indexOf(t)>-1)&&(!c||!c.value||r.dataset.c===c.value)&&(!m||+r.dataset.d>=+m.value);r.hidden=!ok;if(ok)n++});none.hidden=n>0}
+q.oninput=f;if(c)c.onchange=f;if(m)m.onchange=f;
 var go=document.getElementById("go");if(go)go.onclick=function(){document.getElementById("all").scrollIntoView()}}
 var P=window.PC,hc=document.getElementById("hc");
 if(P&&P.length&&hc){var fc=document.getElementById("fcard"),dots=document.getElementById("dots"),i=0,paused=false,tm;
