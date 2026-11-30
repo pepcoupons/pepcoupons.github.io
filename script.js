@@ -3,7 +3,7 @@ function fb(t){var a=document.createElement("textarea");a.value=t;a.style.cssTex
 function copy(t,b){var s=b.querySelector("span")||b,o=s.textContent;
 function ok(){s.textContent="Copied";b.classList.add("done");setTimeout(function(){s.textContent=o;b.classList.remove("done")},1400)}
 if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){fb(t);ok()})}else{fb(t);ok()}}
-document.addEventListener("click",function(e){var b=e.target.closest("[data-code]");if(b&&!b.disabled)copy(b.dataset.code,b)});
+document.addEventListener("click",function(e){var b=e.target.closest("[data-code],[data-copy]");if(b&&!b.disabled)copy(b.dataset.code||b.dataset.copy,b)});
 var q=document.getElementById("q");
 if(q){var c=document.getElementById("fcty"),m=document.getElementById("fmin"),rows=document.querySelectorAll("#tb tr"),none=document.getElementById("none");
 function f(){var t=q.value.trim().toLowerCase(),n=0;rows.forEach(function(r){var ok=(!t||r.dataset.n.indexOf(t)>-1)&&(!c||!c.value||r.dataset.c===c.value)&&(!m||+r.dataset.d>=+m.value);r.hidden=!ok;if(ok)n++});none.hidden=n>0}
