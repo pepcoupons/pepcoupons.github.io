@@ -291,3 +291,84 @@ footer .logo{color:#fff}footer .logo em{color:var(--sun)}footer .nt{fill:var(--n
  .dk .tb .cbtn code{font-size:14px}
  .dk .tb .cbtn span{font-size:12px;padding:7px 9px}
 }
+
+
+/* Definitive featured-deal sizing: content must stay inside the viewport */
+.dk, .dk * { box-sizing:border-box; }
+.dk { width:100%; max-width:100%; overflow-x:hidden; }
+.dk > .w {
+  width:100% !important;
+  max-width:1120px !important;
+  margin:0 auto !important;
+  padding:0 clamp(16px,4vw,24px) !important;
+}
+.dk h2 {
+  max-width:100% !important;
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.15;
+  overflow-wrap:break-word;
+}
+.dk > .w > .sbt {
+  display:block !important;
+  width:100% !important;
+  max-width:620px !important;
+  white-space:normal !important;
+  overflow-wrap:break-word !important;
+  word-break:normal !important;
+  line-height:1.55;
+}
+.dk > .w > .grid {
+  display:block !important;
+  width:100% !important;
+  max-width:460px !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+.dk > .w > .grid > .cd {
+  display:block;
+  width:100% !important;
+  max-width:100% !important;
+  min-width:0 !important;
+  margin:0 !important;
+  overflow:hidden;
+}
+.dk .tt {
+  display:flex !important;
+  width:100%;
+  min-width:0;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  padding:20px clamp(14px,4vw,24px) !important;
+}
+.dk .ch { flex:1 1 auto; min-width:0; gap:10px; }
+.dk .ch > div { min-width:0; }
+.dk .vn { overflow-wrap:anywhere; }
+.dk .dn { flex:0 0 auto; font-size:clamp(32px,7vw,54px) !important; white-space:nowrap; }
+.dk .dn small { font-size:clamp(14px,3vw,22px) !important; }
+.dk .tb { width:100%; padding:16px clamp(14px,4vw,24px) 20px !important; }
+.dk .tb .cbtn {
+  display:flex !important;
+  width:100% !important;
+  max-width:100% !important;
+  min-width:0 !important;
+  flex-direction:row !important;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.dk .tb .cbtn code { min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+.dk .tb .cbtn span { white-space:nowrap; }
+@media(max-width:520px) {
+  .dk { padding:40px 0 48px !important; }
+  .dk > .w { padding-left:16px !important; padding-right:16px !important; }
+  .dk > .w > .grid { max-width:100% !important; }
+  .dk .tt { padding:18px 14px !important; }
+  .dk .sm.da-logo { width:54px; height:46px; flex:0 0 54px; }
+  .dk .vn { font-size:15px; }
+  .dk .ep { font-size:12px; }
+  .dk .dn { font-size:32px !important; }
+  .dk .dn small { font-size:14px !important; }
+  .dk .tb { padding:14px !important; }
+  .dk .tb .cbtn { justify-content:center; }
+}
